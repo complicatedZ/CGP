@@ -59,7 +59,7 @@ def add_proteome_constraint_once(model, flux_limit: float):
 
     abs_flux_vars = []
     for reaction in model.reactions:
-        if reaction.id in biomass_reactions or reaction.id in SHARED_MEDIUM:
+        if reaction.id in biomass_reactions or reaction.id in SHARED_MEDIUM.keys():
             continue
 
         abs_flux_var_name = f"abs_flux_{reaction.id}"
@@ -111,7 +111,7 @@ def apply_medium_from_species_flux(model, met_flux, opt_exchanges):
         if rec_id in opt_exchanges and flux < 0:
             model.reactions.get_by_id(rec_id).lower_bound = flux
 
-    for rec_id in SHARED_MEDIUM:
+    for rec_id in SHARED_MEDIUM.keys():
         model.reactions.get_by_id(rec_id).lower_bound = -1000
 
 
@@ -152,7 +152,7 @@ def simulate_one_species(model, met_flux, opt_exchanges, species_index: int):
     if growth_rate > 0:
         for reaction in model.exchanges:
             flux_value = pfba_solution.fluxes[reaction.id]
-            if flux_value < -1e-2 and reaction.id not in SHARED_MEDIUM:
+            if flux_value < -1e-2 and reaction.id not in SHARED_MEDIUM.keys():
                 total_intake -= flux_value
                 total_nutrient_count += 1
         met_flux_2 = [(rec.id, pfba_solution.fluxes[rec.id]) for rec in model.reactions]

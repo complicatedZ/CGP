@@ -2,6 +2,7 @@
 # Large simulation outputs
 /FBAsolution/
 /FBAsolution.tar.gz
+/revision2
 
 # Python cache
 __pycache__/

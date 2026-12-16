@@ -57,7 +57,7 @@ def build_optional_exchanges(uni_model, drugs_file: Path):
     return [
         rec.id
         for rec in uni_model.exchanges
-        if rec.id not in SHARED_MEDIUM
+        if rec.id not in SHARED_MEDIUM.keys()
         and rec.id != "EX_biomass(e)"
         and rec.id[3:-3] not in drug_list
     ]
