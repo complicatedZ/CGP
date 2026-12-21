@@ -1,0 +1,300 @@
+===== Seed 0 =====
+Running analysis with seed = 0
+Observed Mean: 0.4712, p-value: 0.0099, z-score: 2.69
+===== Seed 1 =====
+Running analysis with seed = 1
+Observed Mean: 0.4237, p-value: 0.1584, z-score: 1.15
+===== Seed 2 =====
+Running analysis with seed = 2
+Observed Mean: 0.4507, p-value: 0.0396, z-score: 2.07
+===== Seed 3 =====
+Running analysis with seed = 3
+Observed Mean: 0.4597, p-value: 0.0396, z-score: 2.10
+===== Seed 4 =====
+Running analysis with seed = 4
+Observed Mean: 0.4717, p-value: 0.0099, z-score: 2.43
+===== Seed 5 =====
+Running analysis with seed = 5
+Observed Mean: 0.4889, p-value: 0.0099, z-score: 2.82
+===== Seed 6 =====
+Running analysis with seed = 6
+Observed Mean: 0.5081, p-value: 0.0099, z-score: 3.25
+===== Seed 7 =====
+Running analysis with seed = 7
+Observed Mean: 0.4883, p-value: 0.0198, z-score: 2.81
+===== Seed 8 =====
+Running analysis with seed = 8
+Observed Mean: 0.4879, p-value: 0.0099, z-score: 3.18
+===== Seed 9 =====
+Running analysis with seed = 9
+Observed Mean: 0.4584, p-value: 0.0297, z-score: 2.08
+===== Seed 10 =====
+Running analysis with seed = 10
+Observed Mean: 0.4667, p-value: 0.0198, z-score: 2.43
+===== Seed 11 =====
+Running analysis with seed = 11
+Observed Mean: 0.4597, p-value: 0.0297, z-score: 2.20
+===== Seed 12 =====
+Running analysis with seed = 12
+Observed Mean: 0.4196, p-value: 0.0594, z-score: 1.38
+===== Seed 13 =====
+Running analysis with seed = 13
+Observed Mean: 0.4699, p-value: 0.0297, z-score: 2.54
+===== Seed 14 =====
+Running analysis with seed = 14
+Observed Mean: 0.4881, p-value: 0.0099, z-score: 2.85
+===== Seed 15 =====
+Running analysis with seed = 15
+Observed Mean: 0.4818, p-value: 0.0198, z-score: 2.60
+===== Seed 16 =====
+Running analysis with seed = 16
+Observed Mean: 0.4718, p-value: 0.0297, z-score: 2.88
+===== Seed 17 =====
+Running analysis with seed = 17
+Observed Mean: 0.4504, p-value: 0.0297, z-score: 2.36
+===== Seed 18 =====
+Running analysis with seed = 18
+Observed Mean: 0.4926, p-value: 0.0099, z-score: 2.87
+===== Seed 19 =====
+Running analysis with seed = 19
+Observed Mean: 0.4685, p-value: 0.0198, z-score: 2.51
+===== Seed 20 =====
+Running analysis with seed = 20
+Observed Mean: 0.4518, p-value: 0.0297, z-score: 2.13
+===== Seed 21 =====
+Running analysis with seed = 21
+Observed Mean: 0.4583, p-value: 0.0396, z-score: 1.98
+===== Seed 22 =====
+Running analysis with seed = 22
+Observed Mean: 0.5111, p-value: 0.0099, z-score: 3.60
+===== Seed 23 =====
+Running analysis with seed = 23
+Observed Mean: 0.4594, p-value: 0.0396, z-score: 2.03
+===== Seed 24 =====
+Running analysis with seed = 24
+Observed Mean: 0.4784, p-value: 0.0099, z-score: 2.60
+===== Seed 25 =====
+Running analysis with seed = 25
+Observed Mean: 0.4720, p-value: 0.0198, z-score: 2.65
+===== Seed 26 =====
+Running analysis with seed = 26
+Observed Mean: 0.4709, p-value: 0.0099, z-score: 2.76
+===== Seed 27 =====
+Running analysis with seed = 27
+Observed Mean: 0.4708, p-value: 0.0099, z-score: 2.67
+===== Seed 28 =====
+Running analysis with seed = 28
+Observed Mean: 0.4403, p-value: 0.0099, z-score: 1.81
+===== Seed 29 =====
+Running analysis with seed = 29
+Observed Mean: 0.4368, p-value: 0.0495, z-score: 1.90
+===== Seed 30 =====
+Running analysis with seed = 30
+Observed Mean: 0.4256, p-value: 0.0693, z-score: 1.48
+===== Seed 31 =====
+Running analysis with seed = 31
+Observed Mean: 0.4460, p-value: 0.0198, z-score: 2.08
+===== Seed 32 =====
+Running analysis with seed = 32
+Observed Mean: 0.4566, p-value: 0.0198, z-score: 2.13
+===== Seed 33 =====
+Running analysis with seed = 33
+Observed Mean: 0.5113, p-value: 0.0099, z-score: 3.56
+===== Seed 34 =====
+Running analysis with seed = 34
+Observed Mean: 0.4582, p-value: 0.0198, z-score: 2.25
+===== Seed 35 =====
+Running analysis with seed = 35
+Observed Mean: 0.4691, p-value: 0.0198, z-score: 2.38
+===== Seed 36 =====
+Running analysis with seed = 36
+Observed Mean: 0.4694, p-value: 0.0198, z-score: 2.22
+===== Seed 37 =====
+Running analysis with seed = 37
+Observed Mean: 0.4942, p-value: 0.0099, z-score: 3.04
+===== Seed 38 =====
+Running analysis with seed = 38
+Observed Mean: 0.4849, p-value: 0.0099, z-score: 3.06
+===== Seed 39 =====
+Running analysis with seed = 39
+Observed Mean: 0.4742, p-value: 0.0099, z-score: 2.34
+===== Seed 40 =====
+Running analysis with seed = 40
+Observed Mean: 0.4168, p-value: 0.0990, z-score: 1.35
+===== Seed 41 =====
+Running analysis with seed = 41
+Observed Mean: 0.4957, p-value: 0.0099, z-score: 3.37
+===== Seed 42 =====
+Running analysis with seed = 42
+Observed Mean: 0.4688, p-value: 0.0099, z-score: 2.41
+===== Seed 43 =====
+Running analysis with seed = 43
+Observed Mean: 0.4699, p-value: 0.0297, z-score: 2.37
+===== Seed 44 =====
+Running analysis with seed = 44
+Observed Mean: 0.4453, p-value: 0.0495, z-score: 1.82
+===== Seed 45 =====
+Running analysis with seed = 45
+Observed Mean: 0.4536, p-value: 0.0396, z-score: 1.84
+===== Seed 46 =====
+Running analysis with seed = 46
+Observed Mean: 0.4679, p-value: 0.0198, z-score: 2.48
+===== Seed 47 =====
+Running analysis with seed = 47
+Observed Mean: 0.4042, p-value: 0.2475, z-score: 0.89
+===== Seed 48 =====
+Running analysis with seed = 48
+Observed Mean: 0.4126, p-value: 0.1782, z-score: 1.00
+===== Seed 49 =====
+Running analysis with seed = 49
+Observed Mean: 0.5213, p-value: 0.0099, z-score: 4.10
+===== Seed 50 =====
+Running analysis with seed = 50
+Observed Mean: 0.4313, p-value: 0.0693, z-score: 1.84
+===== Seed 51 =====
+Running analysis with seed = 51
+Observed Mean: 0.4631, p-value: 0.0099, z-score: 2.30
+===== Seed 52 =====
+Running analysis with seed = 52
+Observed Mean: 0.4568, p-value: 0.0099, z-score: 2.33
+===== Seed 53 =====
+Running analysis with seed = 53
+Observed Mean: 0.4706, p-value: 0.0297, z-score: 2.38
+===== Seed 54 =====
+Running analysis with seed = 54
+Observed Mean: 0.4474, p-value: 0.0396, z-score: 1.80
+===== Seed 55 =====
+Running analysis with seed = 55
+Observed Mean: 0.5040, p-value: 0.0099, z-score: 3.08
+===== Seed 56 =====
+Running analysis with seed = 56
+Observed Mean: 0.4501, p-value: 0.0693, z-score: 1.89
+===== Seed 57 =====
+Running analysis with seed = 57
+Observed Mean: 0.4812, p-value: 0.0099, z-score: 2.52
+===== Seed 58 =====
+Running analysis with seed = 58
+Observed Mean: 0.4812, p-value: 0.0099, z-score: 3.11
+===== Seed 59 =====
+Running analysis with seed = 59
+Observed Mean: 0.4554, p-value: 0.0198, z-score: 2.14
+===== Seed 60 =====
+Running analysis with seed = 60
+Observed Mean: 0.4585, p-value: 0.0198, z-score: 2.55
+===== Seed 61 =====
+Running analysis with seed = 61
+Observed Mean: 0.4924, p-value: 0.0099, z-score: 3.32
+===== Seed 62 =====
+Running analysis with seed = 62
+Observed Mean: 0.4985, p-value: 0.0198, z-score: 2.65
+===== Seed 63 =====
+Running analysis with seed = 63
+Observed Mean: 0.4299, p-value: 0.0594, z-score: 1.49
+===== Seed 64 =====
+Running analysis with seed = 64
+Observed Mean: 0.5178, p-value: 0.0099, z-score: 3.00
+===== Seed 65 =====
+Running analysis with seed = 65
+Observed Mean: 0.4923, p-value: 0.0099, z-score: 3.22
+===== Seed 66 =====
+Running analysis with seed = 66
+Observed Mean: 0.4677, p-value: 0.0297, z-score: 2.26
+===== Seed 67 =====
+Running analysis with seed = 67
+Observed Mean: 0.4610, p-value: 0.0099, z-score: 2.63
+===== Seed 68 =====
+Running analysis with seed = 68
+Observed Mean: 0.4590, p-value: 0.0099, z-score: 2.23
+===== Seed 69 =====
+Running analysis with seed = 69
+Observed Mean: 0.4246, p-value: 0.0891, z-score: 1.42
+===== Seed 70 =====
+Running analysis with seed = 70
+Observed Mean: 0.5043, p-value: 0.0099, z-score: 3.14
+===== Seed 71 =====
+Running analysis with seed = 71
+Observed Mean: 0.4435, p-value: 0.0198, z-score: 1.94
+===== Seed 72 =====
+Running analysis with seed = 72
+Observed Mean: 0.4582, p-value: 0.0099, z-score: 2.24
+===== Seed 73 =====
+Running analysis with seed = 73
+Observed Mean: 0.4678, p-value: 0.0396, z-score: 2.31
+===== Seed 74 =====
+Running analysis with seed = 74
+Observed Mean: 0.4756, p-value: 0.0099, z-score: 2.39
+===== Seed 75 =====
+Running analysis with seed = 75
+Observed Mean: 0.4864, p-value: 0.0099, z-score: 2.80
+===== Seed 76 =====
+Running analysis with seed = 76
+Observed Mean: 0.5172, p-value: 0.0099, z-score: 3.68
+===== Seed 77 =====
+Running analysis with seed = 77
+Observed Mean: 0.4780, p-value: 0.0099, z-score: 2.48
+===== Seed 78 =====
+Running analysis with seed = 78
+Observed Mean: 0.4309, p-value: 0.0594, z-score: 1.35
+===== Seed 79 =====
+Running analysis with seed = 79
+Observed Mean: 0.4062, p-value: 0.1386, z-score: 1.13
+===== Seed 80 =====
+Running analysis with seed = 80
+Observed Mean: 0.4727, p-value: 0.0099, z-score: 2.61
+===== Seed 81 =====
+Running analysis with seed = 81
+Observed Mean: 0.4556, p-value: 0.0198, z-score: 2.31
+===== Seed 82 =====
+Running analysis with seed = 82
+Observed Mean: 0.4799, p-value: 0.0099, z-score: 3.02
+===== Seed 83 =====
+Running analysis with seed = 83
+Observed Mean: 0.4379, p-value: 0.0594, z-score: 1.88
+===== Seed 84 =====
+Running analysis with seed = 84
+Observed Mean: 0.4253, p-value: 0.1089, z-score: 1.31
+===== Seed 85 =====
+Running analysis with seed = 85
+Observed Mean: 0.4674, p-value: 0.0099, z-score: 2.78
+===== Seed 86 =====
+Running analysis with seed = 86
+Observed Mean: 0.4578, p-value: 0.0198, z-score: 2.04
+===== Seed 87 =====
+Running analysis with seed = 87
+Observed Mean: 0.4388, p-value: 0.0495, z-score: 1.88
+===== Seed 88 =====
+Running analysis with seed = 88
+Observed Mean: 0.4438, p-value: 0.0396, z-score: 1.79
+===== Seed 89 =====
+Running analysis with seed = 89
+Observed Mean: 0.4599, p-value: 0.0297, z-score: 2.14
+===== Seed 90 =====
+Running analysis with seed = 90
+Observed Mean: 0.4576, p-value: 0.0198, z-score: 2.20
+===== Seed 91 =====
+Running analysis with seed = 91
+Observed Mean: 0.4669, p-value: 0.0198, z-score: 2.22
+===== Seed 92 =====
+Running analysis with seed = 92
+Observed Mean: 0.4527, p-value: 0.0297, z-score: 2.03
+===== Seed 93 =====
+Running analysis with seed = 93
+Observed Mean: 0.4402, p-value: 0.0594, z-score: 1.89
+===== Seed 94 =====
+Running analysis with seed = 94
+Observed Mean: 0.4812, p-value: 0.0099, z-score: 3.09
+===== Seed 95 =====
+Running analysis with seed = 95
+Observed Mean: 0.4475, p-value: 0.0396, z-score: 1.96
+===== Seed 96 =====
+Running analysis with seed = 96
+Observed Mean: 0.4704, p-value: 0.0099, z-score: 2.65
+===== Seed 97 =====
+Running analysis with seed = 97
+Observed Mean: 0.5037, p-value: 0.0099, z-score: 3.12
+===== Seed 98 =====
+Running analysis with seed = 98
+Observed Mean: 0.5098, p-value: 0.0099, z-score: 4.05
+===== Seed 99 =====
+Running analysis with seed = 99
+Observed Mean: 0.4293, p-value: 0.0990, z-score: 1.60
