@@ -78,10 +78,10 @@ The scripts in `FBAsimulation/` can be used to reproduce the FBA simulations and
 1. `FBAsimulation/simulation_across_species_by_model.py`  
    Perform FBA for each model under the specified environmental conditions.
 
-2. `FBAsimulation/simulation_universal_model_by_file.py` 
+2. `FBAsimulation/simulation_universal_model_by_file.py`  
    Perform FBA for the universal model under the corresponding environmental conditions.
 
-3. `FBAsimulation/construction_reaction_based_graph.py` 
+3. `FBAsimulation/construction_reaction_based_graph.py`  
    Construct a reaction-based mass flow graph from each FBA solution.
 
 4. `FBAsimulation/construction_union_M.ipynb`  
