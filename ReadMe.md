@@ -75,13 +75,13 @@ CGP/
 
 The scripts in `FBAsimulation/` can be used to reproduce the FBA simulations and construct the mass flow graphs used for coarse-graining. If you have downloaded the precomputed simulation results described in Section 2, you can skip the FBA simulations and use the provided results directly. 
 
-1. `FBAsimulation/simulation_across_species.sh`  
+1. `FBAsimulation/simulation_across_species_by_model.py`  
    Perform FBA for each model under the specified environmental conditions.
 
-2. `FBAsimulation/simulation_across_species_by_model.py`  
+2. `FBAsimulation/simulation_universal_model_by_file.py` 
    Perform FBA for the universal model under the corresponding environmental conditions.
 
-3. `FBAsimulation/simulation_universal_model_by_file.py`  
+3. `FBAsimulation/construction_reaction_based_graph.py` 
    Construct a reaction-based mass flow graph from each FBA solution.
 
 4. `FBAsimulation/construction_union_M.ipynb`  
