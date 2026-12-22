@@ -68,3 +68,28 @@ CGP/
 | `universal_model.mat` | Universal metabolic model constructed from the selected AGORA2 models. |
 | `universal_model_reactions&subsystems.xlsx` | Reaction and subsystem annotations for the universal metabolic model. |
 | `environment.yml` | Conda environment specification containing the software dependencies. |
+
+## 4. Running the code
+
+### FBA simulations and network construction
+
+The scripts in `FBAsimulation/` can be used to reproduce the FBA simulations and construct the mass flow graphs used for coarse-graining. If you have downloaded the precomputed simulation results described in Section 2, you can skip the FBA simulations and use the provided results directly. 
+
+1. `FBAsimulation/simulation_across_species.sh`  
+   Perform FBA for each model under the specified environmental conditions.
+
+2. `FBAsimulation/simulation_across_species_by_model.py`  
+   Perform FBA for the universal model under the corresponding environmental conditions.
+
+3. `FBAsimulation/simulation_universal_model_by_file.py`  
+   Construct a reaction-based mass flow graph from each FBA solution.
+
+4. `FBAsimulation/construction_union_M.ipynb`  
+   Combine the sampled reaction-based mass flow graphs into a union mass flow graph for network coarse-graining.
+
+### Figure reproduction
+
+The notebooks in `plot_figure/` contain the analyses and plotting code for the corresponding main and supplementary figures.
+
+
+

@@ -3,6 +3,7 @@
 /FBAsolution/
 /FBAsolution.tar.gz
 /revision2
+/.vscode
 
 # Python cache
 __pycache__/

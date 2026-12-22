@@ -30,6 +30,7 @@ SHARED_MEDIUM = {
     'EX_ca2(e)': 1000.0, 'EX_na1(e)': 1000.0, 'EX_fe2(e)': 1000.0
 }
 
+# input path can be modified to select different input files, e.g., "M9_sufficient_423_1_proteome_{run_index}_by_model.pkl" for species-specific P or "M9_sufficient_423_1_proteome_weakbg.pkl"
 
 def get_input_path(run_index: int):
     return INPUT_DIR / f"M9_sufficient_423_1_proteome_{run_index}_by_model.pkl"
