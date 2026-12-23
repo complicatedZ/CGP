@@ -63,6 +63,7 @@ def main(input_file, output_path, model_file="../universal_model.mat",
         data = pickle.load(f)
 
     all_met_flux = data["all_met_flux"]
+    all_met_flux = all_met_flux.reshape(1, -1)
     # Retained for compatibility with the input data structure.
     all_growth_rate = data.get("all_growth_rate")
     all_medium = data.get("all_random_medium")

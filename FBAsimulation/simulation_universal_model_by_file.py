@@ -12,7 +12,7 @@ from cobra.flux_analysis import pfba
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = SCRIPT_DIR.parents[1]
+PROJECT_ROOT = SCRIPT_DIR.parent
 
 INPUT_DIR = PROJECT_ROOT / "FBAsolution" / "Perturb_P"
 OUTPUT_DIR = PROJECT_ROOT / "FBAsolution" / "Perturb_P"
