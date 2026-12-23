@@ -16,7 +16,7 @@ PROJECT_ROOT = SCRIPT_DIR.parent
 
 INPUT_DIR = PROJECT_ROOT / "FBAsolution" / "Perturb_P"
 OUTPUT_DIR = PROJECT_ROOT / "FBAsolution" / "Perturb_P"
-OPT_EXCHANGES_FILE = PROJECT_ROOT / "opt_exchanges.csv"
+OPT_EXCHANGES_FILE = PROJECT_ROOT / "FBAsolution" / "opt_exchanges.csv" # All non-drug exchange reactions for all selected models
 UNIVERSAL_MODEL_FILE = (
     PROJECT_ROOT / "random_walk" / "universal_model_noegcs_nonreverse_fixed.xml"
 )
