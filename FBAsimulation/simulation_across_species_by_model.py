@@ -110,7 +110,7 @@ def add_total_abs_flux_constraint(model, flux_limit: float, w_dict):
     abs_flux_vars = []
 
     for reaction in model.reactions:
-        if reaction.id == biomass_reaction:
+        if reaction.id == biomass_reaction or reaction.id in SHARED_MEDIUM.keys():
             continue
 
         abs_flux_var_name = f"abs_flux_{reaction.id}"
